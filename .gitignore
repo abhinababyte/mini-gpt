@@ -1,0 +1,12 @@
+# Python virtual environment
+venv/
+__pycache__/
+
+# Dataset and PyTorch tensor files (too large for GitHub and generated automatically)
+input.txt
+train.pt
+val.pt
+meta.pkl
+
+# Saved model weights
+model.pth
